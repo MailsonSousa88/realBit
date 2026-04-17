@@ -1,0 +1,84 @@
+/* style.css */
+
+/* Reset básico e fundo branco */
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #1c41ff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.error-message {
+    margin: 0 0 1rem;
+    min-height: 1.25rem;
+    color: #ffd0d0;
+    font-size: 0.95rem;
+    text-align: center;
+}
+
+
+.menu-container {
+    background-color: solid #e1e1e1;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.327);
+    width: 100%;
+    max-width: 350px;
+}
+
+.converter-card {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Agrupamento de Label e Input */
+.field-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.field-group label {
+    font-weight: bold;
+    color: #ffffff;
+    font-size: 0.9rem;
+    margin-left: 5px;
+}
+
+/* Estilo padronizado para Input e Saídas */
+.styled-field {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e2e2e2;
+    border-radius: 12px; /* Bordas arredondadas */
+    font-size: 1rem;
+    color: #000000;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+/* Estilo específico para campos apenas de leitura */
+.styled-field[readonly] {
+    background-color: #e9e9e9;
+    cursor: default;
+    outline: none;
+}
+
+/* Efeito de foco apenas no input de entrada */
+.styled-field:focus {
+    border-color: #ffffff;
+    outline: none;
+}
+
+/* Ajuste de Placeholder para melhor contraste */
+::placeholder {
+    color: #aaa;
+    opacity: 1;
+}
